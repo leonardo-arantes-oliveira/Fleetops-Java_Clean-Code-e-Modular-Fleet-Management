@@ -1,0 +1,31 @@
+Você foi contratado para desenvolver o protótipo de um sistema que gerencia motoristas e
+as viagens realizadas por uma transportadora. O sistema precisa controlar quem são os motoristas,
+ quais veículos eles usam e calcular custos baseados em regras de negócio.
+
+
+Requisitos do Sistema
+1. Organização e Infraestrutura (Aulas 05 a 09)
+Crie um projeto no IntelliJ.
+Organize o código nos seguintes pacotes:
+br.com.devdojo.frota.dominio (para as classes de objeto).
+br.com.devdojo.frota.test (para a classe com o método main).
+Utilize comentários (Javadoc e de linha) para explicar a lógica de métodos complexos.
+2. Domínio: Classe Motorista (Aulas 10 a 14 e 54 a 56)
+A classe deve ter os seguintes atributos privados:
+nome (String)
+idade (int)
+salario (double)
+categoriaCnh (char: 'A', 'B', 'C' ou 'D')
+Implemente os métodos Getter e Setter para todos os atributos, aplicando validação no Setter da idade (não permitir idade negativa).
+3. Domínio: Classe Viagem (Aulas 40 a 53)
+Atributos: distanciaPercorrida (double), consumoCombustivel (double) e um array de despesas extras (double[]).
+Crie um método chamado imprimirRelatorio que exibe todos os dados da viagem e do motorista responsável.
+Crie um método que utilize Varargs para somar as despesas extras da viagem.
+4. Regras de Negócio e Lógica (Aulas 15 a 39) No seu método main, você deve implementar a seguinte lógica:
+Estruturas Condicionais: * Crie uma lógica para verificar se o motorista pode dirigir um "Caminhão". (Regra: Categoria CNH deve ser 'C' ou 'D' AND idade maior que 21). Use operadores lógicos.
+Use um Operador Ternário para decidir se o motorista receberá um bônus no salário (ex: se viajar mais de 5000km, bônus de 10%).
+Estruturas de Repetição e Arrays:
+Crie um array (ou array multidimensional) para armazenar as distâncias de 5 viagens diferentes.
+Use um laço for ou while para percorrer essas distâncias e calcular a média de quilômetros rodados.
+Use o laço foreach para imprimir a lista de despesas extras cadastradas na classe Viagem.
+Casting: Se houver necessidade de transformar um valor de imposto (double) para um valor inteiro para exibição simples, aplique o casting.
