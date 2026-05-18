@@ -62,7 +62,7 @@ Certifique-se de ter o JDK 17 ou superior instalado.
 Clone o repositório:
 
 Bash
-git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+git clone [https://github.com/leonardo-arantes-oliveira/Fleetops-Java_Clean-Code-e-Modular-Fleet-Management](https://github.com//leonardo-arantes-oliveira/Fleetops-Java_Clean-Code-e-Modular-Fleet-Management)
 Navegue até o diretório raiz do projeto e compile as classes:
 
 Bash
